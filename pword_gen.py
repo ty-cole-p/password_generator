@@ -16,7 +16,9 @@ def password_generator():
    
    for pwords in range(number)
      passwords = ''
-     for  
+     for c in range(length):
+        passwords = passwords + random.choice(chars)
+        
 
 
 
