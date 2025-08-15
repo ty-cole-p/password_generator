@@ -21,6 +21,9 @@ def password_generator():
    print(passwords)
 
 
+password_generator()
+
+
 
 
 
