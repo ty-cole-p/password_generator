@@ -9,4 +9,5 @@ def password_generator():
    number = int(number)
 
    length = input('How many characters would you like for each password?: ')
+   length = int(length)
    
