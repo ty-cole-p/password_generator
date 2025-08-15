@@ -11,5 +11,13 @@ def password_generator():
    length = input('How many characters would you like for each password?: ')
    length = int(length)
 
-   print ('Here are your passwords')
+   print ('Here are your passwords:')
+
    
+   for pwords in range(number)
+     passwords = ''
+     for  
+
+
+
+
