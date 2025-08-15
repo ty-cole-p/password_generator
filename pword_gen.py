@@ -5,6 +5,8 @@ def password_generator():
    
    chars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@£$%^&*().,?0123456789'
 
-   number = input('How many passowrds would you like? ')
+   number = input('How many passowrds would you like?: ')
    number = int(number)
+
+   length = input('How many characters would you like for each password?: ')
    
